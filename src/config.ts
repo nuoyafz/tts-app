@@ -53,10 +53,10 @@ export interface AppConfig {
 // ============================================
 export const config: AppConfig = {
   // AI 文本优化 API Key（阿里云 DashScope）
-  defaultApiKey: 'sk-32554892bdf74eda97f66d41ff87290e',
+  defaultApiKey: '',
   
   // TTS 语音合成 API Key（小米 MiMo）
-  defaultTtsApiKey: 'sk-c0vv4sdbfvgcpyy0sam7fiqbikz3347aawm91th5fls9ponq',
+  defaultTtsApiKey: '',
   
   // 默认模型
   defaultModel: 'qwen3.6-35b-a3b',
